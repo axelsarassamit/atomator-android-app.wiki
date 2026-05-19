@@ -1,8 +1,4 @@
 ## Release History
-
-<details>
-<summary>Click to expand (34 releases)</summary>
-
 | Version | Changes |
 |---------|---------|
 | v1.4.6 | Fix send message shell syntax |
@@ -28,5 +24,3 @@
 | v1.2.0 | **In-app updates** |
 | v1.1.0 | Per-host credentials, WOL |
 | v1.0.0 | Initial release |
-
-</details>
