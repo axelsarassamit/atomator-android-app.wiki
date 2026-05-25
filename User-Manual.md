@@ -1,4 +1,4 @@
-# Atomator Mobile â€” User Manual
+# Atomator Mobile — User Manual
 
 Complete guide to every feature in the app.
 
@@ -30,17 +30,17 @@ Go to **Actions** tab to run commands, or **SSH** tab for an interactive termina
 The main dashboard showing your fleet health at a glance.
 
 **Status Cards:**
-- **Total** â€” number of configured hosts
-- **Online** â€” hosts responding to ping
-- **SSH** â€” hosts with SSH port 22 open (ready for commands)
-- **Offline** â€” hosts not responding
-- **Groups** â€” number of host groups
+- **Total** — number of configured hosts
+- **Online** — hosts responding to ping
+- **SSH** — hosts with SSH port 22 open (ready for commands)
+- **Offline** — hosts not responding
+- **Groups** — number of host groups
 
 **Actions:**
-- **Check All Hosts** â€” ping every host and check SSH (with progress bar)
-- **Fleet Summary** â€” popup showing total RAM, disk warnings, uptime range
+- **Check All Hosts** — ping every host and check SSH (with progress bar)
+- **Fleet Summary** — popup showing total RAM, disk warnings, uptime range
 
-**Recent** â€” last 5 actions you ran with OK/FAIL counts.
+**Recent** — last 5 actions you ran with OK/FAIL counts.
 
 ### Hosts
 List of all hosts organized by group.
@@ -65,33 +65,51 @@ All remote commands organized by category. When you tap an action:
 3. Only targets hosts with SSH available
 
 **System Updates:**
-- Update All â€” apt update + upgrade on all hosts
-- Update + Purge Kernels â€” also removes old kernels to free disk
-- Disable Auto Updates â€” stops unattended-upgrades
+- Update All — apt update + upgrade on all hosts
+- Update + Purge Kernels — also removes old kernels to free disk
+- Disable Auto Updates — stops unattended-upgrades
 
 **Maintenance:**
-- System Cleanup â€” cleans APT cache, old logs, temp files, trash
-- Fix dpkg â€” repairs interrupted package installs
-- Reboot All â€” restarts all hosts (requires confirmation)
-- Shutdown All â€” powers off all hosts (requires confirmation)
+- System Cleanup — cleans APT cache, old logs, temp files, trash
+- Fix dpkg — repairs interrupted package installs
+- Reboot All — restarts all hosts (requires confirmation)
+- Shutdown All — powers off all hosts (requires confirmation)
 
 **Network:**
-- Check Internet â€” verifies WAN access (ping + DNS)
-- Speed Test â€” runs speedtest-cli (prompts to install if missing)
-- Change DNS â€” choose Cloudflare, Google, or Quad9
-- Disable WiFi â€” permanent WiFi disable
+- Check Internet — verifies WAN access (ping + DNS)
+- Speed Test — runs speedtest-cli (prompts to install if missing)
+- Change DNS — choose Cloudflare, Google, or Quad9
+- Disable WiFi — permanent WiFi disable
 
 **Information:**
-- Disk Usage â€” shows disk percentage (runs without sudo)
-- RAM Info â€” memory usage table (runs without sudo)
-- Uptime â€” how long each host has been running
-- Services â€” checks SSH, NetworkManager, cron, rsyslog
-- Hardware Info â€” manufacturer, model, CPU, cores, RAM, disk, OS
+- Disk Usage — shows disk percentage (runs without sudo)
+- RAM Info — memory usage table (runs without sudo)
+- Uptime — how long each host has been running
+- Services — checks SSH, NetworkManager, cron, rsyslog
+- Hardware Info — manufacturer, model, CPU, cores, RAM, disk, OS
 
 **Software:**
-- Install Package â€” enter any apt package name
-- Install/Remove Firefox â€” tries firefox, firefox-esr, and snap
-- Install/Remove Chrome
+- Install Package — enter any apt package name
+- **Install Applications** — 12-app catalog. Tap Install or Remove next to any app:
+  Firefox, Chrome, VLC, GIMP, VS Code, Discord, Zoom, Spotify, Telegram, Steam, LibreOffice, OBS
+
+**Performance Settings:**
+Opens a sub-menu with enable/disable controls for every performance-related setting:
+
+| Setting | Options |
+|---------|---------|
+| CPU Governor | Powersave / Balanced (schedutil) / Performance |
+| Desktop Compositing | Disable / Enable (Xfce) |
+| Bluetooth | Disable / Enable (service + rfkill) |
+| CUPS Printing | Disable / Enable |
+| Avahi / mDNS | Disable / Enable (local network discovery) |
+| Transparent Huge Pages | Disable / madvise |
+| I/O Scheduler | BFQ / mq-deadline |
+| Plymouth Boot Splash | Disable / Enable (edits GRUB) |
+| SSD TRIM | Run fstrim on all mounted SSDs |
+| Swappiness | Adjust slider (0-100) |
+| RAM Cache | Flush page cache and dentries |
+| Temperatures | Read CPU thermal zones + lm-sensors |
 
 ### SSH (Terminal)
 Built-in interactive SSH terminal.
@@ -111,36 +129,36 @@ Built-in interactive SSH terminal.
 Remote management tools.
 
 **Remote:**
-- **Run Command** â€” execute any command on all hosts (or selected group)
-- **Change Password** â€” update SSH password fleet-wide and locally
-- **Send Message** â€” sends popup notification to all desktops (notify-send + zenity)
-- **Lock Screens** â€” instantly locks all desktop screens
+- **Run Command** — execute any command on all hosts (or selected group)
+- **Change Password** — update SSH password fleet-wide and locally
+- **Send Message** — sends popup notification to all desktops (notify-send + zenity)
+- **Lock Screens** — instantly locks all desktop screens
 
 **Wake-on-LAN:**
-- **Collect MAC Addresses** â€” gathers MACs from online hosts
-- **Wake All Hosts** â€” sends WOL magic packets to all
-- **Wake Single Host** â€” pick one host to wake
+- **Collect MAC Addresses** — gathers MACs from online hosts
+- **Wake All Hosts** — sends WOL magic packets to all
+- **Wake Single Host** — pick one host to wake
 
 **Fix:**
-- **Delete SSH Keys** â€” cleans known_hosts
-- **Fix Slow Sudo** â€” adds hostname to /etc/hosts
+- **Delete SSH Keys** — cleans known_hosts
+- **Fix Slow Sudo** — adds hostname to /etc/hosts
 
-**History** â€” shows last 20 actions with OK/FAIL counts. Tap to see details.
+**History** — shows last 20 actions with OK/FAIL counts. Tap to see details.
 
 ### Config
 App settings and tools.
 
-- **SSH Credentials** â€” default username and password for all hosts
-- **Fleet info** â€” host and group counts
-- **Collect MAC Addresses** â€” for Wake-on-LAN
-- **Check for Updates** â€” download new versions or roll back to previous
-  - **Latest tab** â€” checks for new version, shows release notes
-  - **All Versions tab** â€” browse and install any previous version
-- **Debug / Network Test** â€” test internet, local network, SSH, ping, file access
-- **User Manual** â€” this guide
-- **Report a Problem** â€” bug reports and feature requests
-- **About Atomator** â€” version, creator, GitHub links
-- **Clear All Data** â€” reset everything (requires confirmation)
+- **SSH Credentials** — default username and password for all hosts
+- **Fleet info** — host and group counts
+- **Collect MAC Addresses** — for Wake-on-LAN
+- **Check for Updates** — download new versions or roll back to previous
+  - **Latest tab** — checks for new version, shows release notes
+  - **All Versions tab** — browse and install any previous version
+- **Debug / Network Test** — auto-detects WiFi/LAN gateway; tests internet, DNS, HTTP, SSH, ping, subnet scan (1-100), and file-system access
+- **User Manual** — this guide
+- **Report a Problem** — bug reports and feature requests
+- **About Atomator** — version, creator, GitHub links
+- **Clear All Data** — reset everything (requires confirmation)
 
 ---
 
@@ -157,10 +175,10 @@ Organize hosts by adding them with group names:
 ## Smart Host Resolution
 
 When checking hosts, the app identifies each device:
-1. **SSH hostname** â€” runs `hostname` command (most accurate)
-2. **Reverse DNS** â€” looks up the IP in DNS
-3. **MAC vendor** â€” identifies manufacturer (50+ built-in: Dell, HP, Lenovo, Cisco, Ubiquiti, Raspberry Pi, etc.)
-4. **IP address** â€” always shown
+1. **SSH hostname** — runs `hostname` command (most accurate)
+2. **Reverse DNS** — looks up the IP in DNS
+3. **MAC vendor** — identifies manufacturer (50+ built-in: Dell, HP, Lenovo, Cisco, Ubiquiti, Raspberry Pi, etc.)
+4. **IP address** — always shown
 
 ---
 
@@ -192,12 +210,13 @@ All install, update, and remove commands automatically run `dpkg --configure -a`
 | Update won't install | Uninstall app once, then updates work (signing key change) |
 | Message not showing | Requires notify-send or zenity on the host |
 | Terminal won't connect | Check credentials, host must have SSH open |
+| App installer fails | Snap-based apps need snapd installed on the host |
 
 ---
 
 ## Created by
 
-**Axel Sarassamit** â€” axel.sarassamit@gmail.com
+**Axel Sarassamit** — axel.sarassamit@gmail.com
 
 - CLI: github.com/axelsarassamit/atomator
 - App: github.com/axelsarassamit/atomator-android-app

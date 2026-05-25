@@ -12,4 +12,6 @@
 | Update won't install | Uninstall app once (signing key change) |
 | Message not showing | Host needs notify-send or zenity |
 | Terminal won't connect | Check credentials, host needs SSH open |
-| Firefox install fails | Tries firefox, firefox-esr, snap â€” your distro may use a different name |
+| App installer fails | Snap apps need snapd installed on host |
+| Debug shows wrong IP | Update to v1.7.2 — detects WiFi/LAN gateway correctly |
+| Debug shows old version | Update to v1.7.2 — version display was fixed |
